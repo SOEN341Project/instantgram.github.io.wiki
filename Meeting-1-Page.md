@@ -3,27 +3,23 @@
 #### Meeting start: 6:30 pm
 * Decided to change the repo name to reflect our project
 * Decided on front end and back end technology
-* Assigned tasks for sprint 1 to each group member
+* Assigned tasks for sprint 1 to each group member <br />
+<br /> Minutes and wiki (Max)
+<br /> Front end language technology (Antonio)
+<br /> Back end language technology (Bozhidar)
+<br /> Stories (Adnan)
+<br /> Milestones (Justin and Zain)
 
-* Minutes and wiki (Max)
-* Front end language technology (Antonio)
-* Back end language technology (Bozhidar)
-* Stories (Adnan)
-* Milestones (Justin and Zain)
-
-* Discussed Extra features we'll consider implementing
-
-* Liking a picture
-* Tagging
-* Posting a video
-* Ads
-* Favorites album for users
-* View who liked your picture
-* Geotag
-* Cover picture like Facebook
+* Discussed Extra features we'll consider implementing <br />
+<br /> Liking a picture
+<br /> Tagging
+<br /> Posting a video
+<br /> Ads
+<br /> Favorites album for users
+<br /> View who liked your picture
+<br /> Geotag
+<br /> Cover picture like Facebook
 
 * Decided sql as database
-
 * Discussed website name with options like Finstagram and Instantgram
-
 #### Meeting end: 7:30 pm
