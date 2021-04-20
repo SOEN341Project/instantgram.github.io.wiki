@@ -23,4 +23,4 @@
 ## Date: March 15th 2021
 #### Meeting start: 22:00 pm
 * Recording the presentation.
-#### Meeting end:  pm
+#### Meeting end:  00:00am
